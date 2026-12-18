@@ -49,3 +49,21 @@ The country-aware global architecture is specified in the following documents:
 | P2 | Global interoperability | Canonical contracts for organizations, dataset offers, data requests, licences, orders and commissions | C |
 
 Country count is not a launch metric. A country is production-approved only after legal/privacy, security, localization, integration, support and operational sign-off. Country packs cannot provide legal approval by themselves.
+
+## Kernel architecture implementation sequence
+
+The detailed contracts are specified in `docs/WORLDCORE_X_KERNEL_TECHNICAL_ARCHITECTURE.md`. This is a staged implementation plan, not a completion claim.
+
+| Priority | Stage | Required evidence | Gate |
+|---|---|---|---|
+| P0 | K0 — canonical source baseline | One authoritative runtime tree, version inventory, migrations, dependency and test inventory | A |
+| P0 | K1 — kernel contracts | Immutable request context, typed results/errors, module manifest, acyclic registry tests | A |
+| P0 | K2 — persistence and audit ports | Module-owned repositories, migrations, append-only audit contract, SQLite tests | A |
+| P1 | K3 — identity and tenant context | Server-derived membership context and cross-tenant negative tests | B/C |
+| P1 | K4 — jurisdiction and policy ports | Resolver/evaluator integration, versioned decisions, fail-closed tests | B |
+| P1 | K5 — domain integration | Data Governance, Data Exchange, Compliance and Trust integrated through published ports | B/C |
+| P1 | K6 — connector isolation | Separate worker sandbox, egress/resource controls and isolation tests | B/C |
+| P1 | K7 — commercial boundary | Server-side entitlement and metering; Free Core independent of billing | C |
+| P2 | K8 — production gates | Frontend, security, SBOM, backup/restore, load, resilience and independent review evidence | D |
+
+Do not begin K1 implementation until K0 establishes the canonical source baseline. Do not mark a stage complete based on documentation alone.
