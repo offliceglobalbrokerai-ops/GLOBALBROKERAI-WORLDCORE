@@ -8,6 +8,8 @@ The current 0.4.0 package is an evaluation/self-hosted source package, **not a p
 
 ## Architecture and rollout
 
+- [Kernel technical architecture and module contracts](docs/WORLDCORE_X_KERNEL_TECHNICAL_ARCHITECTURE.md)
+
 - [Master reference architecture](docs/WORLDCORE_X_MASTER_REFERENCE_ARCHITECTURE.md)
 
 - [SaaS target architecture](docs/SAAS_TARGET_ARCHITECTURE.md)
