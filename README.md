@@ -33,3 +33,5 @@ The current 0.4.0 package is an evaluation/self-hosted source package, **not a p
 ## Existing release evidence
 
 See the evaluation package's docs/RELEASE_READINESS.md and docs/TECHNICAL_AUDIT_0.4.0.md for the tested scope and outstanding limitations.
+
+- [K0 — audit zdrojové základny a inventář repozitáře](docs/K0_SOURCE_BASELINE_AUDIT_CS.md)
