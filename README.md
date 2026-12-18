@@ -10,9 +10,7 @@ The current 0.4.0 package is an evaluation/self-hosted source package, **not a p
 
 - [Kernel technical architecture and module contracts](docs/WORLDCORE_X_KERNEL_TECHNICAL_ARCHITECTURE.md)
 - [Česká verze technické architektury kernelu](docs/WORLDCORE_X_KERNEL_TECHNICAL_ARCHITECTURE_CS.md)
-
 - [Master reference architecture](docs/WORLDCORE_X_MASTER_REFERENCE_ARCHITECTURE.md)
-
 - [SaaS target architecture](docs/SAAS_TARGET_ARCHITECTURE.md)
 - [SaaS implementation backlog and release gates](docs/SAAS_IMPLEMENTATION_BACKLOG.md)
 - [Product packaging proposal](docs/PRODUCT_PACKAGING_PROPOSAL.md)
@@ -20,6 +18,11 @@ The current 0.4.0 package is an evaluation/self-hosted source package, **not a p
 - [Country Pack specification](docs/COUNTRY_PACK_SPECIFICATION.md)
 - [Global interoperability and data sovereignty](docs/GLOBAL_INTEROPERABILITY_DATA_SOVEREIGNTY.md)
 - [Country research and launch playbook](docs/COUNTRY_LAUNCH_PLAYBOOK.md)
+
+## K0 source baseline
+
+- [K0 — audit zdrojové základny a inventář dokumentačního repozitáře](docs/K0_SOURCE_BASELINE_AUDIT_CS.md)
+- [K0 — nález samostatného runtime repozitáře](docs/K0_RUNTIME_REPOSITORY_DISCOVERY_CS.md)
 
 ## Product invariants
 
@@ -33,5 +36,3 @@ The current 0.4.0 package is an evaluation/self-hosted source package, **not a p
 ## Existing release evidence
 
 See the evaluation package's docs/RELEASE_READINESS.md and docs/TECHNICAL_AUDIT_0.4.0.md for the tested scope and outstanding limitations.
-
-- [K0 — audit zdrojové základny a inventář repozitáře](docs/K0_SOURCE_BASELINE_AUDIT_CS.md)
