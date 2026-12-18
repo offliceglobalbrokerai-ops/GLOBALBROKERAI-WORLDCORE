@@ -67,3 +67,7 @@ The detailed contracts are specified in `docs/WORLDCORE_X_KERNEL_TECHNICAL_ARCHI
 | P2 | K8 — production gates | Frontend, security, SBOM, backup/restore, load, resilience and independent review evidence | D |
 
 Do not begin K1 implementation until K0 establishes the canonical source baseline. Do not mark a stage complete based on documentation alone.
+
+## K0 audit — aktuální blokátor
+
+Audit `docs/K0_SOURCE_BASELINE_AUDIT_CS.md` ověřil rekurzivní Git tree větve `worldcore-development`: 14 souborů (1 README, 11 dokumentačních souborů, 2 JSON schémata), bez aplikačního runtime, dependency manifestu, test suite, migrací a frontendu. K0 je proto **BLOCKED / NOT COMPLETE**. Před K1 je nutné určit a dodat autoritativní runtime ZIP nebo větev a ověřit jeho verzi, původ a testovací postup. Tento audit nespouštěl Actions ani testy.
