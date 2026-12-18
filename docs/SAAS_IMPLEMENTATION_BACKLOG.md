@@ -28,3 +28,24 @@ This backlog is ordered by dependency and risk. It is not a claim that the items
 - A payment provider outage cannot corrupt entitlement history or block Free Core data export.
 - No plugin code is executed in-process as if manifest validation were a sandbox.
 - No production/SaaS readiness claim without evidence for the relevant gate.
+
+## Global country capability workstream
+
+The country-aware global architecture is specified in the following documents:
+- `docs/GLOBAL_COUNTRY_INTELLIGENCE_ARCHITECTURE.md`
+- `docs/COUNTRY_PACK_SPECIFICATION.md`
+- `docs/GLOBAL_INTEROPERABILITY_DATA_SOVEREIGNTY.md`
+- `docs/COUNTRY_LAUNCH_PLAYBOOK.md`
+
+| Priority | Workstream | Deliverable / acceptance evidence | Gate |
+|---|---|---|---|
+| P0 | Country-pack contract | Versioned schema, signature validation, policy precedence and deterministic test fixtures | A |
+| P0 | Jurisdiction resolution | Auditable resolution from verified business, data origin, processing and recipient context; fail-closed for unknown high-risk scope | A/B |
+| P1 | Localization foundation | Locale, currency, time-zone, address, number and document-format services; stable canonical identifiers | A |
+| P1 | Data sovereignty | Data classification, region-aware storage, transfer decision records, backup/log/support path inventory | B/C |
+| P1 | Connector SDK | Least-privilege connector contract, consent, schema mapping, idempotency, audit, revocation and sandbox tests | B |
+| P1 | Country pilot packs | Research and reviewed pilot packs for US and France, then one additional EU market based on confirmed demand | B |
+| P2 | Country operations | Named local review owner, source monitoring, effective-date management, quarterly re-review and rollback drills | C/D |
+| P2 | Global interoperability | Canonical contracts for organizations, dataset offers, data requests, licences, orders and commissions | C |
+
+Country count is not a launch metric. A country is production-approved only after legal/privacy, security, localization, integration, support and operational sign-off. Country packs cannot provide legal approval by themselves.
