@@ -11,6 +11,10 @@ The current 0.4.0 package is an evaluation/self-hosted source package, **not a p
 - [SaaS target architecture](docs/SAAS_TARGET_ARCHITECTURE.md)
 - [SaaS implementation backlog and release gates](docs/SAAS_IMPLEMENTATION_BACKLOG.md)
 - [Product packaging proposal](docs/PRODUCT_PACKAGING_PROPOSAL.md)
+- [Global Country Intelligence architecture](docs/GLOBAL_COUNTRY_INTELLIGENCE_ARCHITECTURE.md)
+- [Country Pack specification](docs/COUNTRY_PACK_SPECIFICATION.md)
+- [Global interoperability and data sovereignty](docs/GLOBAL_INTEROPERABILITY_DATA_SOVEREIGNTY.md)
+- [Country research and launch playbook](docs/COUNTRY_LAUNCH_PLAYBOOK.md)
 
 ## Product invariants
 
