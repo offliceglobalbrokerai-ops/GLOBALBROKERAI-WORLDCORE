@@ -8,6 +8,8 @@ The current 0.4.0 package is an evaluation/self-hosted source package, **not a p
 
 ## Architecture and rollout
 
+- [Master reference architecture](docs/WORLDCORE_X_MASTER_REFERENCE_ARCHITECTURE.md)
+
 - [SaaS target architecture](docs/SAAS_TARGET_ARCHITECTURE.md)
 - [SaaS implementation backlog and release gates](docs/SAAS_IMPLEMENTATION_BACKLOG.md)
 - [Product packaging proposal](docs/PRODUCT_PACKAGING_PROPOSAL.md)
